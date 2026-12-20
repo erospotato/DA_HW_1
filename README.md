@@ -2,7 +2,7 @@
 
 **Business Feasibility Analysis**
 
-An exploratory business analysis evaluating the feasibility of launching an event photobooth rental service. This project focuses initially on Phnom Penh and examines potential market demand, customer preferences, competitors, startup investment, operating expenses, and financial sustainability using the Six Steps of the Data Analytics Process.
+An exploratory business analysis evaluating the feasibility of launching an event photobooth rental service in Cambodia. This project focuses initially on **Phnom Penh** and examines potential market demand, customer preferences, competitors, startup investment, operating expenses, and financial sustainability using the **Six Steps of the Data Analytics Process**.
 
 ---
 
@@ -24,7 +24,7 @@ An exploratory business analysis evaluating the feasibility of launching an even
 
 ## 1. Introduction
 
-This project examines the feasibility of establishing an event photobooth rental business in Cambodia, initially targeting customers in Phnom Penh.
+This project examines the feasibility of establishing an **event photobooth rental business in Cambodia**, initially targeting customers in Phnom Penh.
 
 The proposed business provides portable photobooth services for different occasions, allowing customers to capture memorable moments through instant photo printing and digital photo delivery.
 
@@ -78,7 +78,7 @@ The main objective is to determine whether the business can attract sufficient c
 
 ## 3. Data Understanding
 
-The project requires both primary and secondary data to understand the market and evaluate the business opportunity.
+The project requires both **primary and secondary data** to understand the market and evaluate the business opportunity.
 
 ### 3.1 Primary Data
 
@@ -123,7 +123,7 @@ Secondary data will be collected from existing sources.
 
 This section presents estimated startup costs, operating expenses, revenue projections, and investment recovery.
 
-All financial amounts are expressed in USD.
+**All financial amounts are expressed in USD.**
 
 ### 4.1 Estimated Startup Investment
 
@@ -144,7 +144,7 @@ The proposed initial investment is approximately **$3,000**.
 
 #### Startup Investment Breakdown
 
-![Estimated startup investment](visualizations/startup_costs.png)
+![Estimated startup investment](Charts/startup_costs.png)
 
 ### 4.2 Proposed Rental Packages
 
@@ -190,7 +190,7 @@ The financial projections use **$180** as the average rental price per event.
 
 **Contribution per booking:**
 
-$180 - $45 = $135
+$180 - $45 = **$135**
 
 ### 4.6 Monthly Revenue Projection
 
@@ -210,11 +210,11 @@ Operating Profit = Revenue - Fixed Expenses - Variable Expenses
 
 #### Monthly Revenue vs. Expenses
 
-![Monthly revenue versus expenses](visualizations/revenue_expenses.png)
+![Monthly revenue versus expenses](Charts/revenue_expenses.png)
 
 #### Monthly Operating Profit
 
-![Monthly operating profit](visualizations/monthly_profit.png)
+![Monthly operating profit](Charts/monthly_profit.png)
 
 ### 4.7 Break-Even Analysis
 
@@ -226,13 +226,13 @@ Break-even Bookings = Fixed Expenses / Contribution per Booking
 
 **Calculation:**
 
-$300 / $135 = 2.22 bookings
+$300 / $135 = **2.22 bookings**
 
 Therefore, the business requires at least **3 bookings per month** to cover its estimated monthly operating expenses.
 
 ### 4.8 Investment Payback Analysis
 
-The estimated investment payback period indicates how long it could take to recover the initial $3,000 investment.
+The estimated investment payback period indicates how long it could take to recover the initial **$3,000 investment**.
 
 | Monthly Bookings | Monthly Operating Profit | Estimated Payback |
 |---:|---:|---:|
@@ -244,7 +244,7 @@ The estimated investment payback period indicates how long it could take to reco
 
 #### Estimated Investment Payback
 
-![Investment payback period](visualizations/payback_period.png)
+![Investment payback period](Charts/payback_period.png)
 
 *Payback is calculated using initial investment divided by monthly operating profit. It assumes consistent bookings and excludes taxes, financing costs, depreciation, and additional owner compensation.*
 
@@ -266,7 +266,7 @@ The following tools and technologies are used to organize and present this proje
 
 ## 6. Setup
 
-This project contains a README document and four finished financial visualization images. No additional software installation or chart-generation script is required to view the project.
+This project contains a README document and four finished financial visualization images. **No additional software installation or chart-generation script is required** to view the project.
 
 ### Clone the Repository
 
@@ -282,7 +282,7 @@ hw_1/
 │
 ├── README.md
 │
-└── visualizations/
+└── Charts/
     ├── startup_costs.png
     ├── revenue_expenses.png
     ├── monthly_profit.png
@@ -295,7 +295,7 @@ Open `README.md` to review the business analysis and financial projections. The 
 
 ## 7. Approach: Six Steps of Data Analytics
 
-This project follows the Six Steps of the Data Analytics Process.
+This project follows the **Six Steps of the Data Analytics Process**.
 
 ### Step 1: Asking the Questions
 
@@ -397,7 +397,7 @@ These results will help evaluate whether the business is a suitable investment o
 
 Based on the initial financial assumptions, an event photobooth rental business in Cambodia shows potential as a small business opportunity.
 
-With an estimated startup investment of $3,000 and an average rental price of $180 per event, the proposed business could cover its estimated monthly fixed expenses with approximately three bookings.
+With an estimated startup investment of **$3,000** and an average rental price of **$180 per event**, the proposed business could cover its estimated monthly fixed expenses with approximately three bookings.
 
 At ten bookings per month, the illustrative model projects:
 
