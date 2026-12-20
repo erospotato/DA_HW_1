@@ -2,9 +2,9 @@
 
 **Business Feasibility Analysis | Phnom Penh, Cambodia**
 
-This project explores the feasibility of starting an event photobooth rental business in Cambodia. It examines the potential market, target customers, proposed rental packages, startup investment, operating expenses, revenue projections, break-even point, and estimated investment recovery.
+This project evaluates the feasibility of starting an event photobooth rental business in Cambodia through market research, financial projections, and profitability analysis.
 
-> **Important:** All financial figures in this project are illustrative planning assumptions, not confirmed supplier quotations or actual business results. They should be validated through local quotations, customer surveys, and competitor research before investing.
+> **Note:** All financial figures are illustrative estimates and require further market validation.
 
 ---
 
@@ -13,33 +13,22 @@ This project explores the feasibility of starting an event photobooth rental bus
 1. [Introduction](#1-introduction)
 2. [Business Understanding](#2-business-understanding)
 3. [Data Understanding](#3-data-understanding)
-4. [Visualizations and Financial Results](#4-visualizations-and-financial-results)
+4. [Financial Analysis](#4-financial-analysis)
 5. [Technologies](#5-technologies)
 6. [Setup](#6-setup)
-7. [Approach: Six Steps of Data Analytics](#7-approach-six-steps-of-data-analytics)
+7. [Six Steps of Data Analytics](#7-six-steps-of-data-analytics)
 8. [Business Conclusion](#8-business-conclusion)
 9. [Project Status](#9-project-status)
-10. [Limitations and Future Improvements](#10-limitations-and-future-improvements)
+10. [Limitations](#10-limitations)
 11. [Credits](#11-credits)
 
 ---
 
 ## 1. Introduction
 
-This project examines the feasibility of establishing an **event photobooth rental business in Cambodia**, initially targeting customers in Phnom Penh.
+The proposed business offers portable photobooth rental services for weddings, birthdays, graduations, corporate events, and private celebrations.
 
-The proposed business provides portable photobooth services for different occasions, allowing customers to capture memorable moments through instant photo printing and digital photo delivery.
-
-### Proposed Events
-
-- Weddings
-- Birthday parties
-- Graduation ceremonies
-- Corporate events
-- Private celebrations
-- University events
-
-The main objective is to determine whether the business can attract sufficient customers, generate sustainable revenue, and recover its initial investment.
+The main objective is to evaluate **market demand, profitability, operating costs, and investment recovery.**
 
 ---
 
@@ -47,24 +36,19 @@ The main objective is to determine whether the business can attract sufficient c
 
 ### Business Objectives
 
-- Evaluate the potential demand for photobooth rental services.
-- Identify target customers and their preferences.
-- Research existing competitors in Cambodia.
-- Estimate initial investment and operating expenses.
-- Develop suitable rental packages and pricing.
-- Calculate the monthly break-even point.
-- Evaluate potential profitability and investment recovery.
+- Evaluate market demand and competition.
+- Identify target customers.
+- Estimate startup and operating costs.
+- Develop rental packages.
+- Calculate profitability and break-even points.
 
 ### Target Customers
 
-| Customer Segment | Potential Demand |
-|---|---|
-| Wedding couples | Wedding photography entertainment |
-| Birthday organizers | Party entertainment and souvenirs |
-| University students | Graduation celebrations |
-| Corporate companies | Employee events and promotional activities |
-| Event planners | Additional services for clients |
-| Private party hosts | Personalized event experiences |
+- Wedding couples
+- Birthday organizers
+- University students
+- Corporate companies
+- Event planners
 
 ### Proposed Services
 
@@ -72,143 +56,92 @@ The main objective is to determine whether the business can attract sufficient c
 - Instant photo printing
 - Digital photo delivery
 - Customized photo templates
-- Decorative backdrops
-- Event-themed props
-- Personalized photo layouts
+- Decorative backdrops and props
 
 ---
 
 ## 3. Data Understanding
 
-The project requires both **primary and secondary data** to understand the market and evaluate the business opportunity.
-
-### 3.1 Primary Data
-
-Primary data will be collected directly from potential customers and event organizers.
+### Primary Data
 
 - Customer surveys
-- Interviews with event organizers
-- Preferred rental packages
-- Customer willingness to pay
-- Preferred photobooth designs
-- Expected service quality
-- Customer feedback
+- Event organizer interviews
+- Customer preferences
+- Willingness to pay
 
-### 3.2 Secondary Data
+### Secondary Data
 
-Secondary data will be collected from existing sources.
-
-- Existing photobooth businesses in Cambodia
-- Competitor service packages and advertised prices
-- Photobooth equipment prices
-- Printing supply costs
-- Transportation expenses
-- Social media trends
-- Customer reviews and feedback
-
-### 3.3 Data Requirements
-
-| Category | Information Required |
-|---|---|
-| Customer | Preferences, budgets, and expectations |
-| Market | Demand and event opportunities |
-| Competitor | Pricing, packages, and services |
-| Equipment | Purchase and maintenance costs |
-| Financial | Revenue and operating expenses |
-| Marketing | Advertising costs and customer reach |
-
-*The financial figures presented in this project are illustrative planning estimates. They are not verified market statistics or actual survey findings.*
+- Competitor pricing
+- Equipment prices
+- Printing supplies
+- Transportation costs
+- Market trends
 
 ---
 
-## 4. Visualizations and Financial Results
+## 4. Financial Analysis
 
-This section presents revised estimates for startup costs, operating expenses, revenue projections, and investment recovery.
+*All financial figures are expressed in USD.*
 
-**All financial amounts are expressed in USD.**
-
-### 4.1 Estimated Startup Investment
-
-The revised planning budget is approximately **$4,000**.
-
-The photobooth system allowance is treated as a bundled setup that may include the camera, printer, and computer. This avoids counting the printer twice. The actual equipment package and included accessories must be confirmed with suppliers.
+### 4.1 Startup Investment
 
 | Equipment / Expense | Estimated Cost |
 |---|---:|
-| Photobooth system (camera, printer, and computer allowance) | $2,500 |
+| Photobooth system | $2,500 |
 | Lighting equipment | $180 |
 | Backdrop and stand | $250 |
 | Props and accessories | $120 |
-| Initial printing supplies | $180 |
+| Printing supplies | $180 |
 | Transportation cases | $150 |
-| Branding and launch marketing | $200 |
-| Registration and administration allowance | $70 |
-| Working capital / emergency reserve | $350 |
-| **Total Estimated Startup Investment** | **$4,000** |
+| Branding and marketing | $200 |
+| Registration | $70 |
+| Emergency reserve | $350 |
+| **Total** | **$4,000** |
 
-#### Startup Investment Breakdown
+![Startup Investment](Charts/startup_costs.png)
 
-![Estimated startup investment](Charts/startup_costs.png)
+### 4.2 Rental Packages
 
-*The $4,000 budget is a planning allowance, not a supplier quote. The bundled equipment cost is the largest item and should be verified before purchase.*
-
-### 4.2 Proposed Rental Packages
-
-| Package | Duration | Proposed Price |
+| Package | Duration | Price |
 |---|---|---:|
 | Basic | 2 hours | $120 |
 | Standard | 3 hours | $180 |
 | Premium | 5 hours | $300 |
 | Custom | Flexible | Negotiable |
 
-The financial projections use **$180 as the assumed average rental price per event**. Actual prices should be tested against local competitors and customer willingness to pay.
-
-### 4.3 Estimated Monthly Fixed Expenses
-
-The model assumes the business operates from home or an existing space and does not rent a separate office or storage unit.
+### 4.3 Monthly Fixed Expenses
 
 | Expense | Monthly Cost |
 |---|---:|
 | Marketing | $100 |
-| Equipment maintenance reserve | $50 |
-| Software subscriptions | $15 |
-| Storage allowance | $50 |
-| Phone and internet | $15 |
-| Accounting and administration | $40 |
-| Miscellaneous expenses | $50 |
-| **Total Fixed Expenses** | **$320** |
+| Maintenance | $50 |
+| Software | $15 |
+| Storage | $50 |
+| Internet | $15 |
+| Administration | $40 |
+| Miscellaneous | $50 |
+| **Total** | **$320** |
 
-*If storage is available at home, this cost may be lower. Actual registration, accounting, and tax costs may also differ.*
+### 4.4 Variable Costs per Booking
 
-### 4.4 Estimated Variable Cost per Booking
-
-| Expense | Cost per Event |
+| Expense | Cost |
 |---|---:|
 | Printing supplies | $20 |
 | Transportation | $20 |
 | Event assistance | $15 |
-| Other consumables | $5 |
-| **Total Variable Cost** | **$60** |
+| Consumables | $5 |
+| **Total** | **$60** |
 
-These costs may increase for events with more guests, longer rental periods, higher print volumes, or locations farther from the business.
+### 4.5 Revenue and Profit Projection
 
-### 4.5 Revenue and Profit Assumptions
+**Financial assumptions:**
 
-| Financial Metric | Amount |
-|---|---:|
-| Average rental price | $180 |
-| Variable cost per booking | $60 |
-| Contribution per booking | $120 |
-| Monthly fixed expenses | $320 |
-| Initial investment | $4,000 |
+- Average booking price: **$180**
+- Variable cost per booking: **$60**
+- Profit contribution per booking: **$120**
+- Monthly fixed expenses: **$320**
 
-**Contribution per booking:**
-
-$180 - $60 = **$120**
-
-### 4.6 Monthly Revenue Projection
-
-| Monthly Bookings | Revenue | Total Expenses | Operating Profit |
+| Bookings | Revenue | Expenses | Profit |
 |---:|---:|---:|---:|
 | 2 | $360 | $440 | -$80 |
 | 3 | $540 | $500 | $40 |
@@ -218,42 +151,25 @@ $180 - $60 = **$120**
 | 15 | $2,700 | $1,220 | $1,480 |
 | 20 | $3,600 | $1,520 | $2,080 |
 
-**Formulas:**
+![Revenue vs Expenses](Charts/revenue_expenses.png)
 
-- Revenue = Bookings × Average Rental Price
-- Variable Expenses = Bookings × Variable Cost per Booking
-- Total Expenses = Fixed Expenses + Variable Expenses
-- Operating Profit = Revenue - Total Expenses
+![Monthly Profit](Charts/monthly_profit.png)
 
-#### Monthly Revenue vs. Expenses
-
-![Monthly revenue versus expenses](Charts/revenue_expenses.png)
-
-#### Monthly Operating Profit
-
-![Monthly operating profit](Charts/monthly_profit.png)
-
-### 4.7 Break-Even Analysis
-
-The break-even point estimates how many bookings are required each month to cover operating expenses.
+### 4.6 Break-Even Analysis
 
 **Formula:**
 
-Break-even Bookings = Fixed Expenses / Contribution per Booking
+Break-Even = Fixed Expenses ÷ Contribution per Booking
 
 **Calculation:**
 
-$320 / $120 = 2.67 bookings
+$320 ÷ $120 = 2.67 bookings
 
-Therefore, the business needs **at least 3 bookings per month** to cover its estimated operating expenses.
+The business requires at least **3 bookings per month** to cover operating expenses.
 
-At 3 bookings, the model produces an estimated operating profit of **$40**. This is a narrow margin, so aiming for more than 3 bookings per month would provide a safer operating buffer.
+### 4.7 Investment Payback
 
-### 4.8 Investment Payback Analysis
-
-The estimated investment payback period indicates how long it could take to recover the initial **$4,000 investment**, assuming monthly operating profit remains consistent.
-
-| Monthly Bookings | Monthly Operating Profit | Estimated Payback |
+| Monthly Bookings | Monthly Profit | Payback Period |
 |---:|---:|---:|
 | 3 | $40 | 100 months |
 | 5 | $280 | 14.3 months |
@@ -262,46 +178,38 @@ The estimated investment payback period indicates how long it could take to reco
 | 15 | $1,480 | 2.7 months |
 | 20 | $2,080 | 1.9 months |
 
-#### Estimated Investment Payback
+![Investment Payback](Charts/payback_period.png)
 
-![Investment payback period](Charts/payback_period.png)
-
-*Payback is calculated as initial investment divided by monthly operating profit. It assumes consistent bookings and excludes taxes, financing costs, depreciation, equipment replacement, and additional owner compensation. Actual payback may take longer.*
+*Payback estimates assume consistent bookings and exclude taxes, financing costs, and owner compensation.*
 
 ---
 
 ## 5. Technologies
 
-The following tools and technologies are used to organize and present this project.
-
 | Technology | Purpose |
 |---|---|
-| Microsoft Excel / Google Sheets | Organize financial estimates and calculations |
-| Google Docs | Business analysis documentation |
-| GitHub | Project hosting and version control |
-| Markdown | README documentation |
-| PNG | Financial charts and visualizations |
+| Excel / Google Sheets | Financial calculations |
+| Google Docs | Report writing |
+| GitHub | Project hosting |
+| Markdown | Documentation |
+| PNG | Data visualization |
 
 ---
 
 ## 6. Setup
 
-This project contains a README document and four financial visualization images. No additional software installation or chart-generation script is required to view the project.
-
 ### Clone the Repository
 
 ```bash
 git clone https://github.com/erospotato/DA_HW_1.git
-cd hw_1
+cd DA_HW_1
 ```
 
 ### Project Structure
 
 ```text
-hw_1/
-│
+DA_HW_1/
 ├── README.md
-│
 └── Charts/
     ├── startup_costs.png
     ├── revenue_expenses.png
@@ -309,171 +217,84 @@ hw_1/
     └── payback_period.png
 ```
 
-Open `README.md` to review the business analysis and financial projections. The four charts are displayed directly in the document.
-
 ---
 
-## 7. Approach: Six Steps of Data Analytics
-
-This project follows the **Six Steps of the Data Analytics Process**.
+## 7. Six Steps of Data Analytics
 
 ### Step 1: Asking the Questions
 
-The initial research questions include:
-
-- Is starting an event photobooth rental business in Cambodia profitable and sustainable?
-- Is there sufficient demand for photobooth services?
-- Who are the potential customers?
-- What prices are customers willing to pay?
-- How many competitors already provide similar services?
-- How much initial investment is required?
-- How many bookings are needed monthly to cover operating expenses?
+- Is the business profitable?
+- Who are the target customers?
+- How much investment is required?
+- How many bookings are needed to break even?
 
 ### Step 2: Getting the Data
 
-**Primary Data Collection**
-
-- Conduct customer surveys.
-- Interview event organizers.
-- Ask potential customers about preferred packages and prices.
-- Collect feedback about designs, features, and services.
-
-**Secondary Data Collection**
-
-- Research existing photobooth businesses.
-- Compare competitor packages and advertised prices.
-- Research equipment and printing supply costs.
-- Investigate transportation and operating expenses.
-- Review social media trends and customer feedback.
+Collect customer surveys, competitor prices, supplier quotations, and operating expenses.
 
 ### Step 3: Investigating the Data
 
-Four major areas will be investigated:
-
-**Market Demand**
-
-- Evaluate opportunities in weddings, birthdays, graduations, and corporate events.
-- Identify potential customer groups.
-
-**Competitor Analysis**
-
-- Identify businesses offering similar services.
-- Compare pricing, packages, and customer experience.
-- Examine competitor strengths and weaknesses.
-
-**Customer Preferences**
-
-- Identify popular photobooth styles.
-- Evaluate demand for instant printing.
-- Investigate customized frames, backdrops, props, and digital delivery.
-
-**Cost Analysis**
-
-- Examine equipment prices.
-- Estimate printing expenses.
-- Evaluate transportation and staffing costs.
-- Determine realistic operating expenses.
+Examine market demand, customer preferences, competitors, and business costs.
 
 ### Step 4: Preparing the Data
 
-Collected information will be organized into structured datasets.
-
-- Customer information and preferences
-- Competitor information and pricing
-- Equipment and startup costs
-- Monthly operating expenses
-- Estimated booking numbers
-- Expected revenue
-
-The data will be cleaned and organized to support accurate comparisons and financial calculations.
+Organize and clean collected data into structured financial tables and datasets.
 
 ### Step 5: Analyzing the Data
 
-The analysis will focus on:
-
-1. **Market Analysis:** Evaluate customer interest and identify promising customer groups.
-2. **Competitor Analysis:** Compare competitors based on pricing, services, equipment, and customer experience.
-3. **Financial Analysis:** Estimate startup investment and monthly operating expenses.
-4. **Revenue Analysis:** Estimate potential revenue based on monthly bookings.
-5. **Break-Even Analysis:** Determine the minimum bookings required to cover expenses.
-6. **Investment Analysis:** Estimate the time required to recover the initial investment.
+Evaluate revenue, expenses, profitability, break-even points, and investment recovery.
 
 ### Step 6: Presenting the Results
 
-The findings will be presented using:
-
-- Financial tables
-- Startup cost visualizations
-- Revenue and expense charts
-- Monthly profit projections
-- Break-even calculations
-- Investment payback analysis
-
-These results will help evaluate whether the business is a suitable investment opportunity.
+Present findings through financial tables, charts, and business recommendations.
 
 ---
 
 ## 8. Business Conclusion
 
-Based on the revised illustrative financial assumptions, an event photobooth rental business in Cambodia may be a potential small business opportunity. However, its feasibility depends on securing customers consistently and controlling operating costs.
+The financial model suggests that the business has potential, depending on customer demand and consistent bookings.
 
-With an estimated initial investment of **$4,000**, an average rental price of **$180**, fixed monthly expenses of **$320**, and variable costs of **$60 per booking**, the business would need at least **3 bookings per month** to cover estimated operating expenses.
+At **10 bookings per month**, the business could achieve:
 
-At 10 bookings per month, the model projects:
+- **Monthly revenue:** $1,800
+- **Monthly expenses:** $920
+- **Monthly operating profit:** $880
+- **Investment payback:** 4.5 months
 
-- Monthly revenue: **$1,800**
-- Total monthly expenses: **$920**
-- Monthly operating profit: **$880**
-- Estimated investment payback: **4.5 months**
-
-These figures are projections, not guaranteed results. The payback estimate assumes the business reaches and maintains the stated booking volume from the beginning.
-
-Before investing, the business should obtain actual equipment quotations, verify registration and operating costs, research local competitors, and test customer demand through surveys.
+Further market research is required before investing.
 
 ---
 
 ## 9. Project Status
 
 - [x] Business introduction
-- [x] Business objectives
-- [x] Research questions
-- [x] Primary and secondary data planning
-- [x] Revised startup cost estimates
-- [x] Revised monthly operating expense estimates
+- [x] Research objectives
+- [x] Financial estimates
 - [x] Revenue projections
 - [x] Break-even analysis
 - [x] Investment payback analysis
-- [x] Updated financial chart visualizations
+- [x] Financial visualizations
 - [ ] Customer surveys
 - [ ] Competitor research
 - [ ] Supplier quotations
-- [ ] Actual market data collection
 - [ ] Final feasibility assessment
 
 ---
 
-## 10. Limitations and Future Improvements
+## 10. Limitations
 
-### Current Limitations
-
-- Financial figures are estimates rather than verified supplier quotations.
-- Customer demand has not yet been validated through surveys.
-- Competitor pricing requires further research.
-- The photobooth equipment allowance depends on the final package selected.
-- Revenue projections assume consistent monthly bookings.
-- Taxes, financing costs, depreciation, equipment replacement, and owner compensation are not included.
+- Financial figures are estimated.
+- Customer demand remains unverified.
+- Competitor pricing requires research.
+- Taxes and owner compensation are excluded.
+- Actual bookings may vary monthly.
 
 ### Future Improvements
 
-- Conduct surveys among potential customers in Phnom Penh.
-- Collect quotations from at least three local equipment suppliers.
-- Confirm exactly what is included in each photobooth equipment package.
-- Research existing Cambodian photobooth businesses.
-- Compare actual competitor rental packages.
-- Build a customer demand analysis.
-- Develop more detailed financial forecasts.
-- Update visualizations using collected data.
-- Evaluate marketing strategies and customer acquisition costs.
+- Conduct customer surveys.
+- Obtain supplier quotations.
+- Research local competitors.
+- Update financial projections using real market data.
 
 ---
 
@@ -481,16 +302,10 @@ Before investing, the business should obtain actual equipment quotations, verify
 
 **Project Author:** Molly
 
-**Project Title:** Business Analysis: Event Photobooth Rental Business in Cambodia
-
 **Project Type:** Business Data Analytics
 
-**Industry:** Event Entertainment and Services
+**Industry:** Event Entertainment
 
-**Target Location:** Phnom Penh, Cambodia
+**Location:** Phnom Penh, Cambodia
 
-**Methodology:** Six Steps of the Data Analytics Process
-
-
----
-
+**Methodology:** Six Steps of Data Analytics
