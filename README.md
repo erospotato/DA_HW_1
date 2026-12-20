@@ -491,8 +491,6 @@ Before investing, the business should obtain actual equipment quotations, verify
 
 **Methodology:** Six Steps of the Data Analytics Process
 
-**Tools:** Google Docs, Microsoft Excel, GitHub, and Markdown
 
 ---
 
-*This project is an exploratory business feasibility analysis. All financial projections are illustrative and should not be interpreted as confirmed market performance.*
