@@ -291,7 +291,7 @@ This project contains a README document and four financial visualization images.
 ### Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone [YOUR_REPOSITORY_URL](https://github.com/erospotato/DA_HW_1.git)
 cd hw_1
 ```
 
