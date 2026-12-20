@@ -1,13 +1,12 @@
-# HW1
-# Event Photobooth Rental Business 
+# Business Analysis: Event Photobooth Rental Business
 
 **Business Feasibility Analysis**
 
-An exploratory business analysis evaluating the feasibility of launching an event photobooth rental service. This project examines potential market demand, customer preferences, competitors, startup investment, operating expenses, and financial sustainability through the Six Steps of the Data Analytics Process.
+An exploratory business analysis evaluating the feasibility of launching an event photobooth rental service. This project focuses initially on Phnom Penh and examines potential market demand, customer preferences, competitors, startup investment, operating expenses, and financial sustainability using the Six Steps of the Data Analytics Process.
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 1. [Introduction](#1-introduction)
 2. [Business Understanding](#2-business-understanding)
@@ -156,7 +155,7 @@ The proposed initial investment is approximately **$3,000**.
 | Premium | 5 hours | $300 |
 | Custom | Flexible | Negotiable |
 
-The financial projections use $180 as the average rental price per event.
+The financial projections use **$180** as the average rental price per event.
 
 ### 4.3 Estimated Monthly Operating Expenses
 
@@ -253,26 +252,21 @@ The estimated investment payback period indicates how long it could take to reco
 
 ## 5. Technologies
 
-The following tools are used or planned for this project:
+The following tools and technologies are used to organize and present this project.
 
 | Technology | Purpose |
 |---|---|
-| Python | Generate financial visualizations |
-| Matplotlib | Create charts and graphs |
-| Microsoft Excel / Google Sheets | Organize financial estimates |
+| Microsoft Excel / Google Sheets | Organize financial estimates and calculations |
 | Google Docs | Business analysis documentation |
-| GitHub | Project version control and documentation |
+| GitHub | Project hosting and version control |
 | Markdown | README documentation |
+| PNG | Financial charts and visualizations |
 
 ---
 
 ## 6. Setup
 
-### Requirements
-
-- Python 3
-- Git
-- Matplotlib
+This project contains a README document and four finished financial visualization images. No additional software installation or chart-generation script is required to view the project.
 
 ### Clone the Repository
 
@@ -281,27 +275,12 @@ git clone YOUR_REPOSITORY_URL
 cd hw_1
 ```
 
-### Install Dependencies
-
-```bash
-python -m pip install matplotlib
-```
-
-### Generate Visualizations
-
-```bash
-python generate_charts.py
-```
-
-The script automatically generates four PNG charts inside the `visualizations/` directory.
-
 ### Project Structure
 
 ```text
 hw_1/
 │
 ├── README.md
-├── generate_charts.py
 │
 └── visualizations/
     ├── startup_costs.png
@@ -309,6 +288,8 @@ hw_1/
     ├── monthly_profit.png
     └── payback_period.png
 ```
+
+Open `README.md` to review the business analysis and financial projections. The four charts are displayed directly in the document.
 
 ---
 
@@ -350,20 +331,24 @@ The initial research questions include:
 Four major areas will be investigated:
 
 **Market Demand**
+
 - Evaluate opportunities in weddings, birthdays, graduations, and corporate events.
 - Identify potential customer groups.
 
 **Competitor Analysis**
+
 - Identify businesses offering similar services.
 - Compare pricing, packages, and customer experience.
 - Examine competitor strengths and weaknesses.
 
 **Customer Preferences**
+
 - Identify popular photobooth styles.
 - Evaluate demand for instant printing.
 - Investigate customized frames, backdrops, props, and digital delivery.
 
 **Cost Analysis**
+
 - Examine equipment prices.
 - Estimate printing expenses.
 - Evaluate transportation and staffing costs.
@@ -416,9 +401,9 @@ With an estimated startup investment of $3,000 and an average rental price of $1
 
 At ten bookings per month, the illustrative model projects:
 
-- Monthly revenue: $1,800
-- Total monthly expenses: $750
-- Monthly operating profit: $1,050
+- Monthly revenue: **$1,800**
+- Total monthly expenses: **$750**
+- Monthly operating profit: **$1,050**
 
 However, these results depend on achieving the assumed booking volume and maintaining the estimated costs.
 
@@ -437,8 +422,7 @@ Further market research, customer surveys, and actual competitor and supplier qu
 - [x] Revenue projections
 - [x] Break-even analysis
 - [x] Investment payback analysis
-- [x] Financial visualizations
-- [x] Python chart generation script
+- [x] Financial chart visualizations
 - [ ] Customer surveys
 - [ ] Competitor research
 - [ ] Supplier quotations
@@ -484,7 +468,7 @@ Further market research, customer surveys, and actual competitor and supplier qu
 
 **Methodology:** Six Steps of the Data Analytics Process
 
-**Tools:** Python, Matplotlib, Google Docs, Excel, and GitHub
+**Tools:** Google Docs, Microsoft Excel, GitHub, and Markdown
 
 ---
 
