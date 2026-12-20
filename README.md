@@ -1,8 +1,10 @@
-# Business Analysis: Event Photobooth Rental Business
+# Business Analysis: Event Photobooth Rental Business in Cambodia
 
-**Business Feasibility Analysis**
+**Business Feasibility Analysis | Phnom Penh, Cambodia**
 
-An exploratory business analysis evaluating the feasibility of launching an event photobooth rental service in Cambodia. This project focuses initially on **Phnom Penh** and examines potential market demand, customer preferences, competitors, startup investment, operating expenses, and financial sustainability using the **Six Steps of the Data Analytics Process**.
+This project explores the feasibility of starting an event photobooth rental business in Cambodia. It examines the potential market, target customers, proposed rental packages, startup investment, operating expenses, revenue projections, break-even point, and estimated investment recovery.
+
+> **Important:** All financial figures in this project are illustrative planning assumptions, not confirmed supplier quotations or actual business results. They should be validated through local quotations, customer surveys, and competitor research before investing.
 
 ---
 
@@ -115,98 +117,113 @@ Secondary data will be collected from existing sources.
 | Financial | Revenue and operating expenses |
 | Marketing | Advertising costs and customer reach |
 
-*Note: The financial figures presented in this project are illustrative planning estimates. They are not verified market statistics or actual survey findings.*
+*The financial figures presented in this project are illustrative planning estimates. They are not verified market statistics or actual survey findings.*
 
 ---
 
 ## 4. Visualizations and Financial Results
 
-This section presents estimated startup costs, operating expenses, revenue projections, and investment recovery.
+This section presents revised estimates for startup costs, operating expenses, revenue projections, and investment recovery.
 
 **All financial amounts are expressed in USD.**
 
 ### 4.1 Estimated Startup Investment
 
-The proposed initial investment is approximately **$3,000**.
+The revised planning budget is approximately **$4,000**.
+
+The photobooth system allowance is treated as a bundled setup that may include the camera, printer, and computer. This avoids counting the printer twice. The actual equipment package and included accessories must be confirmed with suppliers.
 
 | Equipment / Expense | Estimated Cost |
 |---|---:|
-| Photobooth system | $1,200 |
-| Photo printer | $500 |
-| Lighting equipment | $150 |
-| Backdrop and stand | $200 |
-| Props and accessories | $100 |
-| Initial printing supplies | $150 |
-| Transportation cases | $100 |
-| Branding and marketing | $200 |
-| Emergency reserve | $400 |
-| **Total** | **$3,000** |
+| Photobooth system (camera, printer, and computer allowance) | $2,500 |
+| Lighting equipment | $180 |
+| Backdrop and stand | $250 |
+| Props and accessories | $120 |
+| Initial printing supplies | $180 |
+| Transportation cases | $150 |
+| Branding and launch marketing | $200 |
+| Registration and administration allowance | $70 |
+| Working capital / emergency reserve | $350 |
+| **Total Estimated Startup Investment** | **$4,000** |
 
 #### Startup Investment Breakdown
 
 ![Estimated startup investment](Charts/startup_costs.png)
 
+*The $4,000 budget is a planning allowance, not a supplier quote. The bundled equipment cost is the largest item and should be verified before purchase.*
+
 ### 4.2 Proposed Rental Packages
 
-| Package | Duration | Estimated Price |
+| Package | Duration | Proposed Price |
 |---|---|---:|
 | Basic | 2 hours | $120 |
 | Standard | 3 hours | $180 |
 | Premium | 5 hours | $300 |
 | Custom | Flexible | Negotiable |
 
-The financial projections use **$180** as the average rental price per event.
+The financial projections use **$180 as the assumed average rental price per event**. Actual prices should be tested against local competitors and customer willingness to pay.
 
-### 4.3 Estimated Monthly Operating Expenses
+### 4.3 Estimated Monthly Fixed Expenses
+
+The model assumes the business operates from home or an existing space and does not rent a separate office or storage unit.
 
 | Expense | Monthly Cost |
 |---|---:|
 | Marketing | $100 |
-| Equipment maintenance | $50 |
-| Software subscriptions | $30 |
-| Storage | $70 |
+| Equipment maintenance reserve | $50 |
+| Software subscriptions | $15 |
+| Storage allowance | $50 |
+| Phone and internet | $15 |
+| Accounting and administration | $40 |
 | Miscellaneous expenses | $50 |
-| **Total Fixed Expenses** | **$300** |
+| **Total Fixed Expenses** | **$320** |
+
+*If storage is available at home, this cost may be lower. Actual registration, accounting, and tax costs may also differ.*
 
 ### 4.4 Estimated Variable Cost per Booking
 
 | Expense | Cost per Event |
 |---|---:|
-| Printing supplies | $15 |
-| Transportation | $15 |
-| Event assistance | $10 |
+| Printing supplies | $20 |
+| Transportation | $20 |
+| Event assistance | $15 |
 | Other consumables | $5 |
-| **Total Variable Cost** | **$45** |
+| **Total Variable Cost** | **$60** |
+
+These costs may increase for events with more guests, longer rental periods, higher print volumes, or locations farther from the business.
 
 ### 4.5 Revenue and Profit Assumptions
 
 | Financial Metric | Amount |
 |---|---:|
 | Average rental price | $180 |
-| Variable cost per booking | $45 |
-| Contribution per booking | $135 |
-| Monthly fixed expenses | $300 |
-| Initial investment | $3,000 |
+| Variable cost per booking | $60 |
+| Contribution per booking | $120 |
+| Monthly fixed expenses | $320 |
+| Initial investment | $4,000 |
 
 **Contribution per booking:**
 
-$180 - $45 = **$135**
+$180 - $60 = **$120**
 
 ### 4.6 Monthly Revenue Projection
 
 | Monthly Bookings | Revenue | Total Expenses | Operating Profit |
 |---:|---:|---:|---:|
-| 2 | $360 | $390 | -$30 |
-| 3 | $540 | $435 | $105 |
-| 5 | $900 | $525 | $375 |
-| 8 | $1,440 | $660 | $780 |
-| 10 | $1,800 | $750 | $1,050 |
-| 15 | $2,700 | $975 | $1,725 |
-| 20 | $3,600 | $1,200 | $2,400 |
+| 2 | $360 | $440 | -$80 |
+| 3 | $540 | $500 | $40 |
+| 5 | $900 | $620 | $280 |
+| 8 | $1,440 | $800 | $640 |
+| 10 | $1,800 | $920 | $880 |
+| 15 | $2,700 | $1,220 | $1,480 |
+| 20 | $3,600 | $1,520 | $2,080 |
 
-**Formula:**
+**Formulas:**
 
-Operating Profit = Revenue - Fixed Expenses - Variable Expenses
+- Revenue = Bookings × Average Rental Price
+- Variable Expenses = Bookings × Variable Cost per Booking
+- Total Expenses = Fixed Expenses + Variable Expenses
+- Operating Profit = Revenue - Total Expenses
 
 #### Monthly Revenue vs. Expenses
 
@@ -218,7 +235,7 @@ Operating Profit = Revenue - Fixed Expenses - Variable Expenses
 
 ### 4.7 Break-Even Analysis
 
-The break-even point determines how many bookings are required each month to cover operating expenses.
+The break-even point estimates how many bookings are required each month to cover operating expenses.
 
 **Formula:**
 
@@ -226,27 +243,30 @@ Break-even Bookings = Fixed Expenses / Contribution per Booking
 
 **Calculation:**
 
-$300 / $135 = **2.22 bookings**
+$320 / $120 = 2.67 bookings
 
-Therefore, the business requires at least **3 bookings per month** to cover its estimated monthly operating expenses.
+Therefore, the business needs **at least 3 bookings per month** to cover its estimated operating expenses.
+
+At 3 bookings, the model produces an estimated operating profit of **$40**. This is a narrow margin, so aiming for more than 3 bookings per month would provide a safer operating buffer.
 
 ### 4.8 Investment Payback Analysis
 
-The estimated investment payback period indicates how long it could take to recover the initial **$3,000 investment**.
+The estimated investment payback period indicates how long it could take to recover the initial **$4,000 investment**, assuming monthly operating profit remains consistent.
 
 | Monthly Bookings | Monthly Operating Profit | Estimated Payback |
 |---:|---:|---:|
-| 3 | $105 | 28.6 months |
-| 5 | $375 | 8 months |
-| 8 | $780 | 3.8 months |
-| 10 | $1,050 | 2.9 months |
-| 15 | $1,725 | 1.7 months |
+| 3 | $40 | 100 months |
+| 5 | $280 | 14.3 months |
+| 8 | $640 | 6.3 months |
+| 10 | $880 | 4.5 months |
+| 15 | $1,480 | 2.7 months |
+| 20 | $2,080 | 1.9 months |
 
 #### Estimated Investment Payback
 
 ![Investment payback period](Charts/payback_period.png)
 
-*Payback is calculated using initial investment divided by monthly operating profit. It assumes consistent bookings and excludes taxes, financing costs, depreciation, and additional owner compensation.*
+*Payback is calculated as initial investment divided by monthly operating profit. It assumes consistent bookings and excludes taxes, financing costs, depreciation, equipment replacement, and additional owner compensation. Actual payback may take longer.*
 
 ---
 
@@ -266,7 +286,7 @@ The following tools and technologies are used to organize and present this proje
 
 ## 6. Setup
 
-This project contains a README document and four finished financial visualization images. **No additional software installation or chart-generation script is required** to view the project.
+This project contains a README document and four financial visualization images. No additional software installation or chart-generation script is required to view the project.
 
 ### Clone the Repository
 
@@ -395,19 +415,20 @@ These results will help evaluate whether the business is a suitable investment o
 
 ## 8. Business Conclusion
 
-Based on the initial financial assumptions, an event photobooth rental business in Cambodia shows potential as a small business opportunity.
+Based on the revised illustrative financial assumptions, an event photobooth rental business in Cambodia may be a potential small business opportunity. However, its feasibility depends on securing customers consistently and controlling operating costs.
 
-With an estimated startup investment of **$3,000** and an average rental price of **$180 per event**, the proposed business could cover its estimated monthly fixed expenses with approximately three bookings.
+With an estimated initial investment of **$4,000**, an average rental price of **$180**, fixed monthly expenses of **$320**, and variable costs of **$60 per booking**, the business would need at least **3 bookings per month** to cover estimated operating expenses.
 
-At ten bookings per month, the illustrative model projects:
+At 10 bookings per month, the model projects:
 
 - Monthly revenue: **$1,800**
-- Total monthly expenses: **$750**
-- Monthly operating profit: **$1,050**
+- Total monthly expenses: **$920**
+- Monthly operating profit: **$880**
+- Estimated investment payback: **4.5 months**
 
-However, these results depend on achieving the assumed booking volume and maintaining the estimated costs.
+These figures are projections, not guaranteed results. The payback estimate assumes the business reaches and maintains the stated booking volume from the beginning.
 
-Further market research, customer surveys, and actual competitor and supplier quotations are necessary before making a final investment decision.
+Before investing, the business should obtain actual equipment quotations, verify registration and operating costs, research local competitors, and test customer demand through surveys.
 
 ---
 
@@ -417,12 +438,12 @@ Further market research, customer surveys, and actual competitor and supplier qu
 - [x] Business objectives
 - [x] Research questions
 - [x] Primary and secondary data planning
-- [x] Initial startup cost estimates
-- [x] Monthly operating expense estimates
+- [x] Revised startup cost estimates
+- [x] Revised monthly operating expense estimates
 - [x] Revenue projections
 - [x] Break-even analysis
 - [x] Investment payback analysis
-- [x] Financial chart visualizations
+- [x] Updated financial chart visualizations
 - [ ] Customer surveys
 - [ ] Competitor research
 - [ ] Supplier quotations
@@ -435,16 +456,18 @@ Further market research, customer surveys, and actual competitor and supplier qu
 
 ### Current Limitations
 
-- Financial figures are estimates rather than verified expenses.
+- Financial figures are estimates rather than verified supplier quotations.
 - Customer demand has not yet been validated through surveys.
 - Competitor pricing requires further research.
-- Actual equipment quotations have not been collected.
+- The photobooth equipment allowance depends on the final package selected.
 - Revenue projections assume consistent monthly bookings.
+- Taxes, financing costs, depreciation, equipment replacement, and owner compensation are not included.
 
 ### Future Improvements
 
 - Conduct surveys among potential customers in Phnom Penh.
-- Collect quotations from local equipment suppliers.
+- Collect quotations from at least three local equipment suppliers.
+- Confirm exactly what is included in each photobooth equipment package.
 - Research existing Cambodian photobooth businesses.
 - Compare actual competitor rental packages.
 - Build a customer demand analysis.
